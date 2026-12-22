@@ -1,6 +1,6 @@
 # ModularMonolithTemplate
 
-An ASP.NET Core modular monolith built with .NET 10 and Aspire.
+An ASP.NET Core modular monolith built with .NET 11 and Aspire.
 
 ## Architecture
 
@@ -21,7 +21,7 @@ Modules communicate through public abstractions and messaging rather than direct
 
 ## Prerequisites
 
-- .NET 10 SDK
+- .NET 11 SDK
 - Docker Desktop
 
 ## Run locally
