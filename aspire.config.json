@@ -1,0 +1,8 @@
+{
+  "appHost": {
+    "path": "src/ModularMonolithTemplate.AppHost/ModularMonolithTemplate.AppHost.csproj"
+  },
+  "sdk": {
+    "version": "17.0.2"
+  }
+}
